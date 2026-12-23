@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Large or local-only files
+data/
+logs/
+tools/
+.vscode/
+checkpoints/old_deep/
+checkpoints/v1_20h_69spk/
+results/old_deep/
+report_overleaf.zip
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+
+# Trained models (~52 MB each) are kept out of the repo
+checkpoints/*.pt

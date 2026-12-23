@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Regression metrics on 2{,}000 one-second test segments, error-free channel.}
+\label{tab:regression}
+\begin{tabular}{lcccc}
+\toprule
+Method & kbps & MSE ($\times10^{-3}$) & RMSE & SNR (dB) \\
+\midrule
+AE & 4 & 5.11 & 0.0715 & 4.08 \\
+AE & 8 & 3.02 & 0.0550 & 6.36 \\
+AE & 16 & 2.35 & 0.0485 & 7.45 \\
+AE, no channel & 8 & 2.42 & 0.0492 & 7.32 \\
+PCA & 4 & 5.54 & 0.0744 & 3.73 \\
+PCA & 8 & 3.76 & 0.0613 & 5.42 \\
+PCA & 16 & 3.04 & 0.0551 & 6.34 \\
+\bottomrule
+\end{tabular}
+\end{table}

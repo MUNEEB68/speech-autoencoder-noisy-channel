@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering
+\caption{STOI at 8~kbps versus channel (Eb/N0 in dB). Bold: best per column.}
+\label{tab:stoi8}
+\begin{tabular}{lcccccccc}
+\toprule
+Method & No err. & AWGN 8 & AWGN 6 & AWGN 4 & AWGN 0 & Ray. 15 & Ray. 10 & Ray. 0 \\
+\midrule
+AE (channel-trained) & 0.76 & 0.76 & 0.76 & \textbf{0.75} & \textbf{0.69} & \textbf{0.75} & \textbf{0.73} & \textbf{0.63} \\
+AE (no channel training) & 0.80 & 0.79 & \textbf{0.77} & 0.71 & 0.56 & 0.73 & 0.67 & 0.48 \\
+PCA & 0.69 & 0.68 & 0.65 & 0.58 & 0.44 & 0.61 & 0.54 & 0.38 \\
+MP3 & 0.86 & 0.71 & 0.23 & 0.05 & 0.00 & 0.08 & 0.03 & 0.00 \\
+Opus & \textbf{0.95} & \textbf{0.90} & 0.55 & 0.24 & 0.11 & 0.34 & 0.17 & 0.08 \\
+\bottomrule
+\end{tabular}
+\end{table*}
